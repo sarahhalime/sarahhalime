@@ -14,16 +14,15 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
 -->
-
 <div align="center">
-
-<img src="star-banner.svg" width="100%" alt="" />
+<img src="galaxy-banner.svg" width="100%" alt="" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Sarah+Halime;CS+%2B+Stats+%40+University+of+Toronto" alt="Sarah Halime" />
 
 <p>
-  <a href="https://sarahhalime.co"><img src="https://img.shields.io/badge/click to see my personal portfolio-A78BFA?style=flat-square&logo=safari&logoColor=0D1117"/></a>
+  <a href="https://sarahhalime.co"><img src="https://img.shields.io/badge/click_to_see_my_personal_portfolio-A78BFA?style=flat-square&logo=safari&logoColor=0D1117"/></a>
 </p>
 
 
