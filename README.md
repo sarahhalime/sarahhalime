@@ -23,31 +23,56 @@ Here are some ideas to get you started:
      Only thing to check: the project repo links (slugs) below.
      ================================================================ -->
 
+<!-- ================================================================
+     Profile README → repo must be named exactly: sarahhalime/sarahhalime
+     Commit BOTH this file and star-banner.svg into that repo.
+     ================================================================ -->
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Sarah+Halime;CS+%2B+Stats+%40+University+of+Toronto;GenAI+%C3%97+Full-Stack;I+build+things+that+ship." alt="intro" />
+<img src="star-banner.svg" width="100%" alt="" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Sarah+Halime;CS+%2B+Stats+%40+University+of+Toronto" alt="Sarah Halime" />
 
 <p>
-  <a href="https://sarahhalime.co"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=flat-square&logo=safari&logoColor=0D1117"/></a>
-  <a href="https://linkedin.com/in/sarah-halime"><img src="https://img.shields.io/badge/LinkedIn-1a1a1a?style=flat-square&logo=linkedin&logoColor=A78BFA"/></a>
-  <a href="mailto:sarah.halime@mail.utoronto.ca"><img src="https://img.shields.io/badge/Email-1a1a1a?style=flat-square&logo=gmail&logoColor=FBBF24"/></a>
+  <a href="https://sarahhalime.co"><img src="https://img.shields.io/badge/portfolio-A78BFA?style=flat-square&logo=safari&logoColor=0D1117"/></a>
 </p>
+
 
 </div>
 
+hi 👋🏻 i'm sarah, a **computer science, statistics and geospatial data science** student at the university of toronto. i enjoy building software from the ground up, working across both the frontend and backend to create complete applications.
 
----
+### 👩🏻‍💻 skills
 
-### ⚡ Some of My Work
+**languages:** python · java · javascript · typescript · c# · r · sql · html/css · risc-v assembly
+<br>
+**frameworks:** react · next.js · node.js · fastapi · genkit · pygame
+<br>
+**tools:** git · github · postgresql · sqlite · figma · llm apis
 
-| Project | What it is | 
-|---|---|
-| **[QUEST](https://github.com/sarahhalime/QUEST)** | Multi-agent GenAI text-RPG — agents that plan, remember, and react | 
-| **[Mindful Harmony](https://github.com/sarahhalime/mindful-harmony)** | GenAI mental-health companion | 
-| **[ShopSavvy](https://github.com/sarahhalime/ShopSavvy)** | AI shopping assistant that reasons over products | 
-| **[EcoSphere](https://github.com/sarahhalime/EcoSphere)** | Climate-data SaaS dashboard | 
-| **[TAMatch](https://github.com/sarahhalime/TAMatch)** | Full-stack platform matching TAs to courses | 
-| **[Assembly Quest](https://github.com/sarahhalime/assembly-quest)** | Low-level game in RISC-V — because range matters |
+### 💼 projects
 
----
+**genai + full-stack**
+- ⚔️ [solo leveling](https://github.com/sarahhalime/UofTHacks13) — a rpg that turns your real goals into quests + get coaching from an ai party, live at [sololeveling.tech](https://www.sololeveling.tech/).
+- 🛍️ [shopsavvy](https://github.com/sarahhalime/ShopSavvy-HackTheNorth) — an ai shopping assistant that reasons over products built using shopify.
+- 🧘 [mindful harmony](https://github.com/sarahhalime/Mindful-Harmony) — a genai mental-health companion, live at [mindfulharmony](https://ignition-hacks-copy-production.up.railway.app/login). 
+- 🌍 [ecosphere](https://github.com/sarahhalime/EcoSphere) — a climate-data saas dashboard, live at [ecosphere.co](https://www.eco-sphere.co/). 
+- 📊 [tonescope](https://github.com/sarahhalime/ToneScope-Sentiment-Analyzer) — a tool that reads text and scores its sentiment and emotional tone.
+
+**python**
+- 🚕 [ridermatch](https://github.com/sarahhalime/RiderMatch) — ride-sharing simulation with dispatcher logic + a city grid model.
+- 🌳 [treemap visualizer](https://github.com/sarahhalime/TreeMap-Visualizer) — interactive visualizer for hierarchical data.
+- 📋 [groupify](https://github.com/sarahhalime/Groupify-Survey-System) — survey system that sorts respondents into groups from their answers.
+- 📞 [mewbiletech](https://github.com/sarahhalime/MewbileTech-Company) — maps phone-call data and generates billing reports.
+
+**systems · risc-v assembly**
+- 🕹️ [sokoban](https://github.com/sarahhalime/Sokoban-RISC-V-Assembly-Edition) — the puzzle game, written in risc-v.
+- 🌑 [scared of the dark](https://github.com/sarahhalime/Scared-Of-The-Dark-RISC-V-Assembly-Edition) — a game built in risc-v assembly.
+
+<sub>note: some repos are private (coursework + in-progress), happy to walk through any of them.</sub>
+
+### 🤝 let's connect
+
+[linkedin](https://linkedin.com/in/sarah-halime) · [email](mailto:sarah.halime@mail.utoronto.ca)
 
