@@ -61,5 +61,5 @@ hi 👋🏻 i'm sarah, a **computer science, statistics and geospatial data scie
 
 ### 🤝 let's connect
 
-[linkedin](https://linkedin.com/in/sarah-halime) · [email](mailto:sarah.halime@mail.utoronto.ca)
+[linkedin](https://linkedin.com/in/sarah-halime) · [email](mailto:sarahhalime55@gmail.com)
 
