@@ -16,18 +16,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<!-- ================================================================
-     Profile README for github.com/sarahhalime
-     → repo must be named exactly:  sarahhalime/sarahhalime
-     Colors match sarahhalime.co (purple #A78BFA / gold #FBBF24 / dark).
-     Only thing to check: the project repo links (slugs) below.
-     ================================================================ -->
-
-<!-- ================================================================
-     Profile README → repo must be named exactly: sarahhalime/sarahhalime
-     Commit BOTH this file and star-banner.svg into that repo.
-     ================================================================ -->
-
 <div align="center">
 
 <img src="star-banner.svg" width="100%" alt="" />
@@ -35,7 +23,7 @@ Here are some ideas to get you started:
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Sarah+Halime;CS+%2B+Stats+%40+University+of+Toronto" alt="Sarah Halime" />
 
 <p>
-  <a href="https://sarahhalime.co"><img src="https://img.shields.io/badge/portfolio-A78BFA?style=flat-square&logo=safari&logoColor=0D1117"/></a>
+  <a href="https://sarahhalime.co"><img src="https://img.shields.io/badge/click to see my personal portfolio-A78BFA?style=flat-square&logo=safari&logoColor=0D1117"/></a>
 </p>
 
 
@@ -54,7 +42,7 @@ hi 👋🏻 i'm sarah, a **computer science, statistics and geospatial data scie
 ### 💼 projects
 
 **genai + full-stack**
-- ⚔️ [solo leveling](https://github.com/sarahhalime/UofTHacks13) — a rpg that turns your real goals into quests + get coaching from an ai party, live at [sololeveling.tech](https://www.sololeveling.tech/).
+- ⚔️ [solo leveling](https://github.com/sarahhalime/UofTHacks13) — a rpg to turn your goals into quests + get coaching from an ai party, live at [sololeveling.tech](https://www.sololeveling.tech/).
 - 🛍️ [shopsavvy](https://github.com/sarahhalime/ShopSavvy-HackTheNorth) — an ai shopping assistant that reasons over products built using shopify.
 - 🧘 [mindful harmony](https://github.com/sarahhalime/Mindful-Harmony) — a genai mental-health companion, live at [mindfulharmony](https://ignition-hacks-copy-production.up.railway.app/login). 
 - 🌍 [ecosphere](https://github.com/sarahhalime/EcoSphere) — a climate-data saas dashboard, live at [ecosphere.co](https://www.eco-sphere.co/). 
