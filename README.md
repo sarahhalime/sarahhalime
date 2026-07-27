@@ -47,6 +47,9 @@ hi 👋🏻 i'm sarah, a **computer science, statistics and geospatial data scie
 - 🌍 [ecosphere](https://github.com/sarahhalime/EcoSphere) — a climate-data saas dashboard, live at [ecosphere.co](https://www.eco-sphere.co/). 
 - 📊 [tonescope](https://github.com/sarahhalime/ToneScope-Sentiment-Analyzer) — a tool that reads text and scores its sentiment and emotional tone.
 
+**hardware + genai + full-stack**
+- 🫠 [mellow](https://github.com/sarahhalime/HackThe6ix) — a focus companion with two bodies, one brain: a physical desk creature (buttons, lcd faces, speaks to you, hears "mellow" like a siri) + a blob on your screen. grab your phone or leave your desk and both bodies rampage; your camera-measured heart rate maps which subjects stress you most. live at [mellow.com](https://mellow-gcwm.onrender.com/) - limited web version, you're missing the good half (the hardware).
+
 **python**
 - 🚕 [ridermatch](https://github.com/sarahhalime/RiderMatch) — ride-sharing simulation with dispatcher logic + a city grid model.
 - 🌳 [treemap visualizer](https://github.com/sarahhalime/TreeMap-Visualizer) — interactive visualizer for hierarchical data.
