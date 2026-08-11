@@ -56,6 +56,9 @@ hi 👋🏻 i'm sarah, a **computer science, statistics and geospatial data scie
 - 📋 [groupify](https://github.com/sarahhalime/Groupify-Survey-System) — survey system that sorts respondents into groups from their answers.
 - 📞 [mewbiletech](https://github.com/sarahhalime/MewbileTech-Company) — maps phone-call data and generates billing reports.
 
+**java**
+- 🗓️ [planpal](https://github.com/sarahhalime/PlanPal) — a group trip planner with shared events, itineraries, maps, weather forecasts, and expense splitting. java swing desktop app built on clean architecture.
+
 **systems · risc-v assembly**
 - 🕹️ [sokoban](https://github.com/sarahhalime/Sokoban-RISC-V-Assembly-Edition) — the puzzle game, written in risc-v.
 - 🌑 [scared of the dark](https://github.com/sarahhalime/Scared-Of-The-Dark-RISC-V-Assembly-Edition) — a game built in risc-v assembly.
