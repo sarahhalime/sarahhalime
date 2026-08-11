@@ -44,7 +44,7 @@ hi 👋🏻 i'm sarah, a **computer science, statistics and geospatial data scie
 - ⚔️ [solo leveling](https://github.com/sarahhalime/UofTHacks13) — a rpg to turn your goals into quests + get coaching from an ai party, live at [sololeveling.tech](https://www.sololeveling.tech/).
 - 🛍️ [shopsavvy](https://github.com/sarahhalime/ShopSavvy-HackTheNorth) — an ai shopping assistant that reasons over products built using shopify.
 - 🧘 [mindful harmony](https://github.com/sarahhalime/Mindful-Harmony) — a genai mental-health companion, live at [mindfulharmony](https://ignition-hacks-copy-production.up.railway.app/login). 
-- 🌍 [ecosphere](https://github.com/sarahhalime/EcoSphere) — a climate-data saas dashboard, live at [ecosphere.co](https://www.eco-sphere.co/). 
+- 🌍 [ecosphere](https://github.com/sarahhalime/EcoSphere) — a climate-data saas dashboard, live at [ecosphere.co](https://eco-sphere-zeta.vercel.app/). 
 - 📊 [tonescope](https://github.com/sarahhalime/ToneScope-Sentiment-Analyzer) — a tool that reads text and scores its sentiment and emotional tone.
 
 **hardware + genai + full-stack**
